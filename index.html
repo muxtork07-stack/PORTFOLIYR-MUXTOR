@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кенчаев Мухтор — Дизайнер</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo" data-i18n="logo">KM</div>
+      <nav class="main-nav">
+        <a href="#hero" data-i18n="nav.home">Главная</a>
+        <a href="#about" data-i18n="nav.about">Обо мне</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Портфолио</a>
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="#contact" data-i18n="nav.contact">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switcher" role="group" aria-label="Выбор языка">
+          <button data-lang="ru" class="lang-btn active">RU</button>
+          <button data-lang="tj" class="lang-btn">TJ</button>
+          <button data-lang="en" class="lang-btn">EN</button>
+        </div>
+        <button class="theme-toggle" aria-label="Переключить тему">
+          <span class="theme-icon"></span>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Меню">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main class="smooth-scroll">
+      <section id="hero" class="hero section">
+        <div class="hero-grid" data-parallax-wrapper>
+          <div class="hero-content">
+            <p class="eyebrow" data-i18n="hero.tagline">
+              Графический · UX/UI · Motion
+            </p>
+            <h1 data-i18n="hero.title">
+              Превращаю идеи в визуальные системы, которые
+              <span>работают и впечатляют</span>
+            </h1>
+            <p class="subtitle" data-i18n="hero.subtitle">
+              Меня зовут Кенчаев Мухтор. Создаю цельный визуальный язык брендов и
+              цифровые продукты с фокусом на опыт пользователя и микро-анимации.
+            </p>
+            <div class="hero-cta">
+              <a class="btn primary" href="#portfolio" data-i18n="hero.primaryCta"
+                >Смотреть проекты</a
+              >
+              <a class="btn ghost" href="#contact" data-i18n="hero.secondaryCta"
+                >Обсудить задачу</a
+              >
+            </div>
+          </div>
+          <div class="hero-visual" data-parallax-depth="12">
+            <div class="gradient-orb" data-parallax-depth="18"></div>
+            <div class="hero-photo" data-parallax-depth="20">
+              <img
+                src="photo_2025-11-21_16-31-26.jpg"
+                alt="Кенчаев Мухтор"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="about.eyebrow">Обо мне</p>
+          <h2 data-i18n="about.title">Кратко о подходе</h2>
+        </div>
+        <div class="about-grid">
+          <p data-i18n="about.body">
+            Уже более пяти лет создаю визуальные идентичности, интерфейсы и
+            анимацию. Люблю минимализм, осознанные акценты и строгую типографику.
+            Сочетаю художественный взгляд и системное мышление, чтобы каждый
+            проект выглядел актуально и решал бизнес-задачи.
+          </p>
+          <div class="skills">
+            <h3 data-i18n="about.skillsTitle">Навыки и инструменты</h3>
+            <ul>
+              <li>Adobe Photoshop</li>
+              <li>CorelDRAW</li>
+              <li>Figma</li>
+              <li>Blender (3D)</li>
+              <li>After Effects</li>
+            </ul>
+            <div class="software-icons" aria-label="Используемые программы">
+              <div class="software-card" title="Adobe Photoshop">
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="56" height="56" rx="14"></rect>
+                  <text x="20" y="40">Ps</text>
+                </svg>
+                <span>Photoshop</span>
+              </div>
+              <div class="software-card" title="CorelDRAW">
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="56" height="56" rx="18"></rect>
+                  <path
+                    d="M32 12c-8 6-14 14-14 20 0 6 5 12 14 20 9-8 14-14 14-20 0-6-6-14-14-20Z"
+                  ></path>
+                </svg>
+                <span>CorelDRAW</span>
+              </div>
+              <div class="software-card" title="Figma">
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="56" height="56" rx="18"></rect>
+                  <path
+                    d="M24 12h8a8 8 0 0 1 0 16h-8V12Zm0 16h8a8 8 0 0 1 0 16h-8V28Zm0 16h8a8 8 0 1 1-8 8V44Zm8-32h8a8 8 0 0 1 0 16h-8V12Zm8 16a8 8 0 0 1 0 16h-8V28Z"
+                  ></path>
+                </svg>
+                <span>Figma</span>
+              </div>
+              <div class="software-card" title="Blender">
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="56" height="56" rx="18"></rect>
+                  <path
+                    d="M20 28c5-5 11-10 12-11s2 0 3 1l3 3 6-1c2 0 3 2 2 4l-2 3 3 2c4 2 5 6 3 10-2 5-8 8-14 8s-12-4-14-9c-2-4-1-8 2-10Z"
+                  ></path>
+                  <circle cx="34" cy="38" r="6"></circle>
+                </svg>
+                <span>Blender</span>
+              </div>
+              <div class="software-card" title="After Effects">
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="56" height="56" rx="14"></rect>
+                  <text x="18" y="40">Ae</text>
+                </svg>
+                <span>After Effects</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="portfolio.eyebrow">Портфолио</p>
+          <h2 data-i18n="portfolio.title">Подборка проектов</h2>
+        </div>
+        <div class="portfolio-grid">
+          <article class="project-card" data-parallax-depth="8">
+            <div class="project-cover cover-1"></div>
+            <div class="project-info">
+              <h3 data-i18n="portfolio.project1Title">
+                Брендинг технологического стартапа
+              </h3>
+              <p data-i18n="portfolio.project1Desc">
+                Система визуальных паттернов, гайдбук и промо-лендинг.
+              </p>
+            </div>
+          </article>
+          <article class="project-card" data-parallax-depth="12">
+            <div class="project-cover cover-2"></div>
+            <div class="project-info">
+              <h3 data-i18n="portfolio.project2Title">
+                UX/UI для мобильного банка
+              </h3>
+              <p data-i18n="portfolio.project2Desc">
+                Дизайн системы, дизайн-токены и сценарии микровзаимодействий.
+              </p>
+            </div>
+          </article>
+          <article class="project-card" data-parallax-depth="16">
+            <div class="project-cover cover-3"></div>
+            <div class="project-info">
+              <h3 data-i18n="portfolio.project3Title">
+                Motion-анимация для кампании
+              </h3>
+              <p data-i18n="portfolio.project3Desc">
+                Сториборды, 3D-сцены и синхрон с саунд-дизайном.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="services section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="services.eyebrow">Услуги</p>
+          <h2 data-i18n="services.title">Чем могу помочь</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <rect x="6" y="6" width="36" height="36" rx="10"></rect>
+                <text x="15" y="31">Ps</text>
+              </svg>
+            </div>
+            <h3 data-i18n="services.service1Title">Графический дизайн</h3>
+            <p data-i18n="services.service1Desc">
+              Айдентика, презентации, рекламные материалы и гайдбуки.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <rect x="6" y="6" width="36" height="36" rx="12"></rect>
+                <path
+                  d="M18 10h6a6 6 0 1 1 0 12h-6V10Zm0 12h6a6 6 0 1 1 0 12h-6V22Zm6-12h6a6 6 0 0 1 0 12h-6V10Z"
+                ></path>
+              </svg>
+            </div>
+            <h3 data-i18n="services.service2Title">UX/UI дизайн</h3>
+            <p data-i18n="services.service2Desc">
+              Аналитика, CJM, дизайн-системы, прототипы и тестирование.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="18" r="9"></circle>
+                <path
+                  d="M12 32c4-4 8-6 12-6s8 2 12 6v8H12v-8Z"
+                ></path>
+              </svg>
+            </div>
+            <h3 data-i18n="services.service3Title">Motion дизайн</h3>
+            <p data-i18n="services.service3Desc">
+              Сториборды, 2D/3D-анимация, рилсы и промо-ролики.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path
+                  d="M10 30c3-5 10-12 14-14 4 2 11 9 14 14v8H10v-8Z"
+                ></path>
+                <path
+                  d="M24 10c-3 2-6 6-6 10 0 4 3 8 6 8s6-4 6-8c0-4-3-8-6-10Z"
+                ></path>
+              </svg>
+            </div>
+            <h3 data-i18n="services.service4Title">3D визуализация</h3>
+            <p data-i18n="services.service4Desc">
+              Продуктовые сцены, стилизованные рендеры и концепты.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Контакты</p>
+          <h2 data-i18n="contact.title">Давайте обсудим проект</h2>
+        </div>
+        <div class="contact-card">
+          <div>
+            <p class="subtitle" data-i18n="contact.subtitle">
+              Открыт к новым коллаборациям, постоянным проектам и консультациям.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span data-i18n="contact.emailLabel">Почта</span
+                ><a href="mailto:hello@mukhtor.design">hello@mukhtor.design</a>
+              </li>
+              <li>
+                <span data-i18n="contact.phoneLabel">Телефон</span
+                ><a href="tel:+998909999999">+998 90 999 99 99</a>
+              </li>
+              <li>
+                <span>Behance</span
+                ><a target="_blank" rel="noreferrer" href="https://behance.net/"
+                  >behance.net/mukhtor</a
+                >
+              </li>
+              <li>
+                <span>Dribbble</span
+                ><a target="_blank" rel="noreferrer" href="https://dribbble.com/"
+                  >dribbble.com/mukhtor</a
+                >
+              </li>
+              <li>
+                <span>Telegram</span
+                ><a target="_blank" rel="noreferrer" href="https://t.me/"
+                  >t.me/mukhtor</a
+                >
+              </li>
+            </ul>
+            <div class="glass-icon-row">
+              <a
+                class="glass-icon"
+                href="https://behance.net/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Behance"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M4.2 7.2h3.6c2 0 3.2 1 3.2 2.6 0 1-.5 2-1.5 2.3 1.3.3 2 1.3 2 2.7 0 1.9-1.3 3.2-3.6 3.2H4.2V7.2Zm2.5 4.1h1c.8 0 1.3-.4 1.3-1.1S8.5 9 7.7 9H6.7v2.3Zm0 4.3h1.3c.9 0 1.4-.4 1.4-1.2s-.5-1.2-1.4-1.2H6.7v2.4Zm9.6-5.9c2.1 0 3.5 1.4 3.5 3.6 0 .3 0 .6-.1.8h-4.9c.2.9.8 1.3 1.6 1.3.7 0 1.2-.3 1.4-.8h1.8c-.4 1.5-1.7 2.4-3.3 2.4-2.1 0-3.5-1.5-3.5-3.7s1.4-3.6 3.5-3.6Zm1.7 2.7c-.1-.8-.7-1.3-1.7-1.3s-1.5.5-1.7 1.3h3.4Zm-4-4.1h4.8v1.3h-4.8V7.7Z"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                class="glass-icon"
+                href="https://dribbble.com/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Dribbble"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 2.2c-5.4 0-9.8 4.4-9.8 9.8s4.4 9.8 9.8 9.8 9.8-4.4 9.8-9.8S17.4 2.2 12 2.2Zm6.8 9.2c-.2 0-4.2-.1-8.1 1.2 1.3 3.6 2.9 6.6 3.1 7a8.2 8.2 0 0 1-1.8.2c-4.5 0-8.2-3.7-8.2-8.2 0-4.1 3.1-7.5 7.2-8.1.2.3 2 2.9 3.4 5.5-3.7 1.1-7.1 1.1-7.3 1.1l-.1 1.5c.1 0 4.2 0 8.3-1.3.2.3.4.7.5 1-.2 0-3.5 1.1-5.2 3.7-1.2 1.8-1.6 3.6-1.7 4.1-.2-.2-2.6-3.3-2.6-7.1 0-.5.1-1.1.2-1.6 1.2.1 4.7.1 8.4-1.1 1.1 2 2 4.2 2.5 6.5.4-.9.7-1.9.7-3a8 8 0 0 0-.2-1.5Z"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                class="glass-icon"
+                href="https://t.me/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Telegram"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M21.8 4.2a1.2 1.2 0 0 0-1.4-.1L3.3 11.7a1 1 0 0 0 .1 2l4.5 1.4 1.8 4.7a1 1 0 0 0 .9.6h.1c.3 0 .6-.2.8-.4l2.5-2.6 4.6 3.4c.2.2.6.3.9.3a1.2 1.2 0 0 0 1.2-.9l2.5-15.3c0-.3-.1-.6-.3-.9ZM9.6 17l-.9-2.3 6.4-4.1-4.5 5.4-1 .9Zm7.6 2-3.2-2.4 4.6-9.4-8.9 5.7-3.6-1.1 13-5.6-1.9 12.8Z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="cta-column">
+            <p data-i18n="contact.cta">
+              Оставьте заявку — вернусь с идеями и таймингом в течение дня.
+            </p>
+            <a class="btn primary full" href="mailto:hello@mukhtor.design"
+              data-i18n="contact.button"
+              >Написать</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.copyright">© 2025 Кенчаев Мухтор</p>
+      <p data-i18n="footer.motto">Минимализм. Тактильность. Смысл.</p>
+    </footer>
+
+    <script id="translations" type="application/json">
+      {
+        "ru": {
+          "logo": "KM",
+          "nav.home": "Главная",
+          "nav.about": "Обо мне",
+          "nav.portfolio": "Портфолио",
+          "nav.services": "Услуги",
+          "nav.contact": "Контакты",
+          "hero.tagline": "Графический · UX/UI · Motion",
+          "hero.title": "Превращаю идеи в визуальные системы, которые <span>работают и впечатляют</span>",
+          "hero.subtitle": "Меня зовут Кенчаев Мухтор. Создаю цельный визуальный язык брендов и цифровые продукты с фокусом на опыт пользователя и микро-анимации.",
+          "hero.primaryCta": "Смотреть проекты",
+          "hero.secondaryCta": "Обсудить задачу",
+          "about.eyebrow": "Обо мне",
+          "about.title": "Кратко о подходе",
+          "about.body": "Уже более пяти лет создаю визуальные идентичности, интерфейсы и анимацию. Люблю минимализм, осознанные акценты и строгую типографику. Сочетаю художественный взгляд и системное мышление, чтобы каждый проект выглядел актуально и решал бизнес-задачи.",
+          "about.skillsTitle": "Навыки и инструменты",
+          "portfolio.eyebrow": "Портфолио",
+          "portfolio.title": "Подборка проектов",
+          "portfolio.project1Title": "Брендинг технологического стартапа",
+          "portfolio.project1Desc": "Система визуальных паттернов, гайдбук и промо-лендинг.",
+          "portfolio.project2Title": "UX/UI для мобильного банка",
+          "portfolio.project2Desc": "Дизайн системы, дизайн-токены и сценарии микровзаимодействий.",
+          "portfolio.project3Title": "Motion-анимация для кампании",
+          "portfolio.project3Desc": "Сториборды, 3D-сцены и синхрон с саунд-дизайном.",
+          "services.eyebrow": "Услуги",
+          "services.title": "Чем могу помочь",
+          "services.service1Title": "Графический дизайн",
+          "services.service1Desc": "Айдентика, презентации, рекламные материалы и гайдбуки.",
+          "services.service2Title": "UX/UI дизайн",
+          "services.service2Desc": "Аналитика, CJM, дизайн-системы, прототипы и тестирование.",
+          "services.service3Title": "Motion дизайн",
+          "services.service3Desc": "Сториборды, 2D/3D-анимация, рилсы и промо-ролики.",
+          "services.service4Title": "3D визуализация",
+          "services.service4Desc": "Продуктовые сцены, стилизованные рендеры и концепты.",
+          "contact.eyebrow": "Контакты",
+          "contact.title": "Давайте обсудим проект",
+          "contact.subtitle": "Открыт к новым коллаборациям, постоянным проектам и консультациям.",
+          "contact.emailLabel": "Почта",
+          "contact.phoneLabel": "Телефон",
+          "contact.cta": "Оставьте заявку — вернусь с идеями и таймингом в течение дня.",
+          "contact.button": "Написать",
+          "footer.motto": "Минимализм. Тактильность. Смысл.",
+          "footer.copyright": "© 2025 Кенчаев Мухтор"
+        },
+        "en": {
+          "logo": "KM",
+          "nav.home": "Home",
+          "nav.about": "About",
+          "nav.portfolio": "Portfolio",
+          "nav.services": "Services",
+          "nav.contact": "Contact",
+          "hero.tagline": "Graphic · UX/UI · Motion",
+          "hero.title": "I turn ideas into visual systems that <span>perform and impress</span>",
+          "hero.subtitle": "My name is Kenchaev Mukhtor. I craft cohesive brand languages and digital products focused on user experience and micro-animations.",
+          "hero.primaryCta": "View projects",
+          "hero.secondaryCta": "Start a brief",
+          "about.eyebrow": "About",
+          "about.title": "Process in short",
+          "about.body": "For 5+ years I have been shaping visual identities, interfaces and motion. I love minimalism, thoughtful accents and strict typography—balancing artistry with systems thinking so every project solves business goals.",
+          "about.skillsTitle": "Skills & tools",
+          "portfolio.eyebrow": "Portfolio",
+          "portfolio.title": "Selected work",
+          "portfolio.project1Title": "Branding a tech startup",
+          "portfolio.project1Desc": "Visual pattern library, brand book and promo landing page.",
+          "portfolio.project2Title": "Mobile banking UX/UI",
+          "portfolio.project2Desc": "Design system, tokens and micro-interaction scenarios.",
+          "portfolio.project3Title": "Campaign motion graphics",
+          "portfolio.project3Desc": "Storyboards, 3D scenes and sync with sound design.",
+          "services.eyebrow": "Services",
+          "services.title": "How I can help",
+          "services.service1Title": "Graphic design",
+          "services.service1Desc": "Identity, decks, marketing materials and brand guides.",
+          "services.service2Title": "UX/UI design",
+          "services.service2Desc": "Research, CJMs, design systems, prototypes and testing.",
+          "services.service3Title": "Motion design",
+          "services.service3Desc": "Storyboards, 2D/3D animation, reels and promo spots.",
+          "services.service4Title": "3D visualization",
+          "services.service4Desc": "Product scenes, stylized renders and concept art.",
+          "contact.eyebrow": "Contact",
+          "contact.title": "Let's talk about your product",
+          "contact.subtitle": "Open for collaborations, long-term support and consulting.",
+          "contact.emailLabel": "Email",
+          "contact.phoneLabel": "Phone",
+          "contact.cta": "Share the brief — I will respond with ideas and timing within a day.",
+          "contact.button": "Write to me",
+          "footer.motto": "Minimalism. Tactility. Meaning.",
+          "footer.copyright": "© 2025 Kenchaev Mukhtor"
+        },
+        "tj": {
+          "logo": "KM",
+          "nav.home": "Асосӣ",
+          "nav.about": "Дар бораи ман",
+          "nav.portfolio": "Корҳо",
+          "nav.services": "Хизматрасониҳо",
+          "nav.contact": "Тамос",
+          "hero.tagline": "Тарроҳии графикӣ · UX/UI · Моушн",
+          "hero.title": "Ман ғояҳоро ба системаҳои визуалӣ табдил медиҳам, ки <span>кор мекунанд ва таассурот мебахшанд</span>",
+          "hero.subtitle": "Номи ман Кенчаев Мухтор аст. Забони визуалии брендҳо ва маҳсулоти рақамиро бо диққат ба таҷрибаи корбар ва микро-аниматсияҳо месозам.",
+          "hero.primaryCta": "Нигоҳ ба лоиҳаҳо",
+          "hero.secondaryCta": "Маслиҳат кардан",
+          "about.eyebrow": "Дар бораи ман",
+          "about.title": "Муошират дар чанд ҷумла",
+          "about.body": "Зиёда аз панҷ сол аст, ки ман айдентика, интерфейс ва аниматсия месозам. Ба минимализм, акцентҳои огоҳона ва типография такя мекунам, то ҳар лоиҳа ҳамзамон зебо ва натиҷабахш бошад.",
+          "about.skillsTitle": "Донандагӣ ва абзорҳо",
+          "portfolio.eyebrow": "Портфолио",
+          "portfolio.title": "Интихоби лоиҳаҳо",
+          "portfolio.project1Title": "Брендинг барои стартапи технологӣ",
+          "portfolio.project1Desc": "Китобхонаи паттернҳо, гайдбук ва лендинги промо.",
+          "portfolio.project2Title": "UX/UI барои бонки мобилӣ",
+          "portfolio.project2Desc": "Дизайн-система, токенҳо ва сенарияҳои микровзаимодействия.",
+          "portfolio.project3Title": "Motion барои маъракаи эҷодӣ",
+          "portfolio.project3Desc": "Сторибордҳо, саҳнаҳои 3D ва ҳамоҳангӣ бо садо.",
+          "services.eyebrow": "Хизматрасониҳо",
+          "services.title": "Чӣ гуна кӯмак мекунам",
+          "services.service1Title": "Тарроҳии графикӣ",
+          "services.service1Desc": "Айдентика, презентатсияҳо, маводи таблиғотӣ ва гайдбук.",
+          "services.service2Title": "Тарроҳии UX/UI",
+          "services.service2Desc": "Таҳлил, CJM, дизайн-системаҳо, прототипҳо ва санҷиш.",
+          "services.service3Title": "Motion дизайн",
+          "services.service3Desc": "Сториборд, анимацияи 2D/3D, роликҳо ва промо.",
+          "services.service4Title": "Визуализатсияи 3D",
+          "services.service4Desc": "Саҳнаҳои маҳсулот, рендерҳои стильдор ва консептҳо.",
+          "contact.eyebrow": "Тамос",
+          "contact.title": "Биёед лоиҳаро баррасӣ кунем",
+          "contact.subtitle": "Барои ҳамкорӣ, лоиҳаҳои дарозмуддат ва машварат кушода ҳастам.",
+          "contact.emailLabel": "Почта",
+          "contact.phoneLabel": "Телефон",
+          "contact.cta": "Дархост фиристед — дар давоми як рӯз бо идеяҳо ва мӯҳлат ҷавоб медиҳам.",
+          "contact.button": "Навиштан",
+          "footer.motto": "Минимализм. Ҳассосият. Маъно.",
+          "footer.copyright": "© 2025 Кенчаев Мухтор"
+        }
+      }
+    </script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
